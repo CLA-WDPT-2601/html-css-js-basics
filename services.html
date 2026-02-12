@@ -4,35 +4,41 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>My Website - Our Services</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <div>
       <h1>Our Services</h1>
       <p>Discover our various website services</p>
+      <p>Our Services are in the next part</p>
       <div style="display: flex; gap: 10px; padding: 10px">
         <div style="border: 1px solid black">
-          <h2>Web Development</h2>
-          <p>
-            We offer cutting-edge web development services to create stunning
-            websites.
+          <h2>Web <span>Development</span></h2>
+          <p class="service-description">
+            We offer <span>cutting-edge</span> web development services to
+            create stunning websites.
           </p>
         </div>
         <div style="border: 1px solid black">
           <h2>SEO Optimization</h2>
-          <p>
-            Improve your website's visibility on search engines with our SEO
-            services.
+          <p class="service-description">
+            <b>
+              Improve your website's visibility on search engines with our
+              <span>SEO</span>
+              services.
+            </b>
           </p>
         </div>
         <div style="border: 1px solid black">
           <h2>Content Creation</h2>
-          <p>
-            Engage your audience with high-quality content crafted by our expert
-            writers.
+          <p class="service-description" id="myid">
+            Engage your audience with <span>high-quality</span> content crafted
+            by our expert writers.
           </p>
         </div>
       </div>
     </div>
+    <button id="btn">Click me</button>
     <a href="index.html">Go Home</a>
   </body>
 </html>

@@ -1,0 +1,58 @@
+/* p {
+  color: red;
+} */
+
+/* * {
+  color: blue;
+} */
+
+/* This is a comment 
+asfdfw
+sdgwrgwr
+wrgwgwrgwrg
+*/
+
+/* span {
+  color: green;
+} */
+
+/* p span {
+  color: green;
+} */
+
+/* p > span {
+  color: green;
+} */
+
+input[type="email"] {
+  border: 1px solid red;
+}
+
+p {
+  color: red;
+}
+
+.service-description {
+  color: blue;
+}
+
+#myid {
+  color: orange;
+}
+
+#btn {
+  background-color: green;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 24px;
+}
+
+#btn:hover {
+  background-color: darkgreen;
+}
+
+h1,
+h2 {
+  color: red;
+}
